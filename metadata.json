@@ -1,0 +1,6 @@
+{
+  "name": "IGCSE 0580 Interactive Worksheet · Chapters 18–20",
+  "description": "Interactive remedial and enrichment mathematics worksheet for IGCSE 0580 Grade 10 (Curved Graphs, Symmetry, Circle Theorems, Histograms, and Cumulative Frequency) with integer-result questions, multi-trial scoring, tab-focus diagnostics, PDF export, and automated score reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
